@@ -1,11 +1,11 @@
-{"updatedAt":"2026-12-31T02:45:00+09:00","items":[
-{"id":"us_departure","name":"미국 대사관 인력·가족 철수","weight":3,"rule":"미 국무부가 한국에 authorized 또는 ordered departure 발표","checked":false,"note":"미 국무부 한국 여행경보 1단계(2025-05-28 발령) 유지, 철수 발표 없음 (2026-12-31 확인)","url":"https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html"},
-{"id":"usfk_families","name":"주한미군 가족 실제 대피","weight":3,"rule":"공식 발표된 실제 대피. 정기 훈련 제외","checked":false,"note":"가족 대피 발표 없음. 이란전 관련 주한미군 의료진 차출 보도만 있음 (2026-12-31 확인)","url":"https://www.usfk.mil/"},
-{"id":"allies_leave","name":"여러 나라의 한국 출국 권고","weight":3,"rule":"2개국 이상 공식 권고","checked":false,"note":"영국 외무부 한국 출국 권고 없음(2026-12-09 갱신). 최근 출국 권고 보도는 쿠바 대상 (2026-12-31 확인)","url":"https://www.gov.uk/foreign-travel-advice/south-korea"},
-{"id":"airlines","name":"항공사 한국행 중단","weight":3,"rule":"안보 사유로 2개사 이상 중단 또는 전쟁보험 거절. 파업·날씨·경영 사유 제외","checked":false,"note":"안보 사유 한국행 중단 보도 없음. 제주 강풍 결항은 날씨 사유 (2026-12-31 확인)","url":"https://news.google.com/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC%20%ED%95%9C%EA%B5%AD%ED%96%89%20%EC%9A%B4%ED%95%AD%20%EC%A4%91%EB%8B%A8&hl=ko&gl=KR&ceid=KR%3Ako"},
-{"id":"defcon","name":"데프콘 격상 또는 동원령","weight":2,"rule":"데프콘 3 이하 또는 동원령 공식 발표","checked":false,"note":"최근 14일 격상·동원령 보도 없음 (2026-12-31 확인)","url":"https://www.mnd.go.kr/"},
-{"id":"nk_forces","name":"북한군 대규모 전방 집결","weight":2,"rule":"군 당국 확인. 미사일 발사만으로는 체크 금지","checked":false,"note":"저격수·드론 포착 등 국지 동향만 보도, 대규모 집결 확인 없음 (2026-12-31 확인)","url":"https://www.jcs.mil.kr/"},
+{"updatedAt":"2026-12-31T12:07:35+09:00","items":[
+{"id":"us_departure","name":"미국 대사관 인력·가족 철수","weight":3,"rule":"미 국무부가 한국에 authorized 또는 ordered departure 발표","checked":false,"note":"국무부 페이지 접속 차단으로 직접 확인 못 함 (2026-12-31). 검색에서 철수 발표 없음","url":"https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html"},
+{"id":"usfk_families","name":"주한미군 가족 실제 대피","weight":3,"rule":"공식 발표된 실제 대피. 정기 훈련 제외","checked":false,"note":"가족 대피 발표·보도 없음 (2026-12-31 확인)","url":"https://www.usfk.mil/"},
+{"id":"allies_leave","name":"여러 나라의 한국 출국 권고","weight":3,"rule":"2개국 이상 공식 권고","checked":false,"note":"영국 외무부 여행권고 2026-12-09 갱신본 기준 출국 권고 없음(검색으로 확인), 다른 나라 권고 보도도 없음 (2026-12-31 확인)","url":"https://www.gov.uk/foreign-travel-advice/south-korea"},
+{"id":"airlines","name":"항공사 한국행 중단","weight":3,"rule":"안보 사유로 2개사 이상 중단 또는 전쟁보험 거절. 파업·날씨·경영 사유 제외","checked":false,"note":"안보 사유 한국행 중단 보도 없음 (2026-12-31 확인)","url":"https://news.google.com/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC%20%ED%95%9C%EA%B5%AD%ED%96%89%20%EC%9A%B4%ED%95%AD%20%EC%A4%91%EB%8B%A8&hl=ko&gl=KR&ceid=KR%3Ako"},
+{"id":"defcon","name":"데프콘 격상 또는 동원령","weight":2,"rule":"데프콘 3 이하 또는 동원령 공식 발표","checked":false,"note":"격상·동원령 보도 없음 (2026-12-31 확인)","url":"https://www.mnd.go.kr/"},
+{"id":"nk_forces","name":"북한군 대규모 전방 집결","weight":2,"rule":"군 당국 확인. 미사일 발사만으로는 체크 금지","checked":false,"note":"DMZ 일대 저격수·견인포 추가 배치 정황 보도, 군 당국의 대규모 집결 확인 없음. 합참은 MDL 작업 감소 발표(12-01) (2026-12-31 확인)","url":"https://www.kyeonggi.com/article/20261231580008"},
 {"id":"nk_medical","name":"북한 의료·보급물자 전방 이동","weight":2,"rule":"군 당국 확인 또는 주요 언론 2곳 이상","checked":false,"note":"관련 보도 없음 (2026-12-31 확인)","url":"https://www.jcs.mil.kr/"},
-{"id":"cyber","name":"대규모 사이버 공격","weight":1,"rule":"국가 사이버위기 경보 '경계' 이상","checked":false,"note":"사이버위기 경보 '주의' 단계(12월 중순 상향). '경계' 아님 (2026-12-31 확인)","url":"https://www.ncsc.go.kr/"},
-{"id":"gps","name":"GPS 교란 급증","weight":1,"rule":"3일 이상 연속 대규모 장애","checked":false,"note":"국내 대규모 장애 보도 없음. 최근 보도는 영국 항공편 대상 (2026-12-31 확인)","url":"https://news.google.com/search?q=GPS%20%EA%B5%90%EB%9E%80&hl=ko&gl=KR&ceid=KR%3Ako"}
+{"id":"cyber","name":"대규모 사이버 공격","weight":1,"rule":"국가 사이버위기 경보 '경계' 이상","checked":false,"note":"사이버위기 경보 '주의'(2026-12-15~2027-01-14). '경계' 아님 (2026-12-31 확인)","url":"https://www.dailysecu.com/news/articleView.html?idxno=210259"},
+{"id":"gps","name":"GPS 교란 급증","weight":1,"rule":"3일 이상 연속 대규모 장애","checked":false,"note":"국내 3일 이상 대규모 장애 보도 없음 (2026-12-31 확인)","url":"https://news.google.com/search?q=GPS%20%EA%B5%90%EB%9E%80&hl=ko&gl=KR&ceid=KR%3Ako"}
 ]}
