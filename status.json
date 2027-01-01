@@ -1,4 +1,4 @@
-{"updatedAt":"2027-01-01T06:04:24+09:00","items":[
+{"updatedAt":"2027-01-01T18:04:09+09:00","items":[
 {"id":"us_departure","name":"미국 대사관 인력·가족 철수","weight":3,"rule":"미 국무부가 한국에 authorized 또는 ordered departure 발표","checked":false,"note":"간접 확인: 검색에서 국무부 철수 발표 보도 없음. RSS·경보 페이지는 접속 차단 (2027-01-01 확인)","url":"https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html"},
 {"id":"usfk_families","name":"주한미군 가족 실제 대피","weight":3,"rule":"공식 발표된 실제 대피. 정기 훈련 제외","checked":false,"note":"가족 대피 발표·보도 없음 (2027-01-01 확인)","url":"https://www.usfk.mil/"},
 {"id":"allies_leave","name":"여러 나라의 한국 출국 권고","weight":3,"rule":"2개국 이상 공식 권고","checked":false,"note":"간접 확인: 검색에서 출국 권고 보도 없음, 캐나다·호주는 일반 주의 수준. 영국·캐나다·일본 페이지는 접속 차단 (2027-01-01 확인)","url":"https://www.gov.uk/foreign-travel-advice/south-korea"},
