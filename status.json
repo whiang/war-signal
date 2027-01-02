@@ -1,4 +1,4 @@
-{"updatedAt":"2027-01-02T22:25:35+09:00","items":[
+{"updatedAt":"2027-01-02T22:32:52+09:00","items":[
 {"id":"us_departure","name":"미국 대사관 인력·가족 철수","weight":3,"rule":"미 국무부가 한국에 authorized 또는 ordered departure 발표","checked":false,"note":"간접 확인: 검색에서 국무부 철수 발표 보도 없음. RSS·경보 페이지는 접속 차단 (2027-01-02 확인)","url":"https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html"},
 {"id":"usfk_families","name":"주한미군 가족 실제 대피","weight":3,"rule":"공식 발표된 실제 대피. 정기 훈련 제외","checked":false,"note":"가족 대피 발표·보도 없음 (2027-01-02 확인)","url":"https://www.usfk.mil/"},
 {"id":"allies_leave","name":"여러 나라의 한국 출국 권고","weight":3,"rule":"2개국 이상 공식 권고","checked":false,"note":"간접 확인: 검색에서 출국 권고 보도 없음, 호주는 일반 주의 수준. 영국·캐나다·일본 페이지는 접속 차단 (2027-01-02 확인)","url":"https://www.gov.uk/foreign-travel-advice/south-korea"},
@@ -12,7 +12,7 @@
 {"id":"rok_emergency","name":"한국 국가비상사태·충무사태 선포 또는 예비군 소집","weight":3,"rule":"정부 공식 발표. 정기 예비군 훈련 제외","checked":false,"note":"선포·소집 발표 없음 (2027-01-02 확인)","url":"https://www.mnd.go.kr/"},
 {"id":"west_sea","name":"북한 서해 어선 철수·해안포 포문 개방","weight":2,"rule":"우리 군 당국 확인","checked":false,"note":"검색에서 최근 군 당국의 어선 철수·포문 개방 확인 없음 (2027-01-02 확인)","url":"http://www.shinmoongo.net/182842"},
 {"id":"market","name":"한국 CDS·원달러 환율 급등","weight":1,"rule":"1주 안에 한국 CDS 프리미엄 2배 이상 또는 원달러 환율 5% 이상 상승","checked":false,"note":"원달러 1,335.4원(12-24)→1,325.9원(12-31 마지막 종가), 1주 -0.7%. 한국 CDS 수치는 확인 못 함 (2027-01-02 확인)","url":"https://www.nocutnews.co.kr/news/6629568"},
-{"id":"infra_hack","name":"기반시설 운영사 해킹 공식 확인","weight":2,"rule":"전력·수도·통신·금융 기반시설 운영사 해킹을 운영사 또는 정부가 최근 30일 안에 공식 발표(1건 이상)","checked":true,"note":"한전이 11월 해킹으로 비공개 군사정보 6건 유출을 공식 발표(2026-12-23, 연합뉴스·MBC·JTBC). 수자원공사 탈취는 해커 주장만 있음 (2027-01-02 확인)","url":"https://www.yna.co.kr/view/AKR20261223181400003"},
+{"id":"infra_hack","name":"기반시설 운영사 해킹 공식 확인","weight":2,"rule":"전력·수도·통신·금융 기반시설 운영사 해킹을 운영사 또는 정부가 최근 30일 안에 공식 발표(1건 이상)","checked":true,"note":"한전이 11월 해킹으로 비공개 군사정보 6건 유출을 공식 발표(2026-12-23, 연합뉴스·MBC·JTBC). 수자원공사도 개인정보 1만6602명 유출 공식 발표(12월 하순 보도, 다크웹 추가 탈취 주장은 미확인) (2027-01-02 확인)","url":"https://www.yna.co.kr/view/AKR20261223181400003"},
 {"id":"blackout","name":"공격에 의한 광역 정전","weight":2,"rule":"시·도 단위 이상 정전이고 원인이 외부 공격으로 공식 확인. 설비 고장·날씨 제외","checked":false,"note":"전력거래소 공급예비율 51.5%, 상태 정상. 최근 정전은 국지적이고 설비 사유 (2027-01-02 확인)","url":"https://www.kpx.or.kr/"},
 {"id":"telecom","name":"공격에 의한 통신망 장애","weight":1,"rule":"전국 단위 통신 장애 또는 해저케이블 절단이고 원인이 외부 공격으로 공식 확인 또는 주요 언론 2곳 이상","checked":false,"note":"전국 장애·해저케이블 절단 보도 없음 (2027-01-02 확인)","url":"https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307"},
 {"id":"finance_down","name":"공격에 의한 금융 전산 마비","weight":1,"rule":"여러 금융사 동시 전산 장애이고 원인이 외부 공격으로 공식 확인","checked":false,"note":"12-24 나이스정보통신 30분 카드결제 장애(1개사, 공격 아님) 외 없음 (2027-01-02 확인)","url":"https://www.fsc.go.kr/no010101"}
